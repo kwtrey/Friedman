@@ -1,0 +1,17 @@
+Package: Friedman
+Title: Tools for sports data analysis, organization, and visualization
+Version: 0.1.0
+Authors@R: 
+    person("Trevon", "Brown", , "Trevonb@usf.edu", role = c("aut", "cre"))
+Description: This package provides simple functions to clean sports game log stats, calculate the players efficiency ratings, and compare the athletes custom S3 leaderboard objectives and generate clear visualizations to help provide a better understanding.
+Depends: 
+    R (>= 3.5.0)
+Imports: 
+    ggplot2,
+    rlang,
+    stats
+License: MIT + file LICENSE
+LazyData: true
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
